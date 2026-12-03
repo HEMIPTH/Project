@@ -78,7 +78,7 @@ Document loadSingleDocument(const std::string& filePath) {
     return doc; // Возвращаем заполненную структуру Document
 }
 
-std::vector<Document> loadALLDocuments(const std::string& dirPath) {
+std::vector<Document> loadAllDocuments(const std::string& dirPath) {
     std::vector<Document> documents;
     std::vector<std::string> paths = getTextFilePaths(dirPath); // Получаем список путей к текстовым файлам в директории
 
