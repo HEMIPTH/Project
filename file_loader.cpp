@@ -3,6 +3,7 @@
 #include <dirent.h> // Работа с папками через указатель DIR* и структуру dirent
 #include <fstream>
 #include <iostream>
+#include <vector>
 
 bool isDirectoryValid(const std::string& dirPath) {
     DIR* dir = opendir(dirPath.c_str()); // Пытаемся открыть папку
