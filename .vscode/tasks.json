@@ -11,6 +11,7 @@
                 "-g",
                 "${workspaceFolder}/main.cpp",
                 "${workspaceFolder}/file_loader.cpp",
+                "${workspaceFolder}/search_engine.cpp",
                 "-o",
                 "${workspaceFolder}/search_engine"
             ],
