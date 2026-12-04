@@ -1,3 +1,4 @@
+#pragma once // Предотвращает повторное включение заголовочного файла
 
 #include <string>
 #include <vector>
